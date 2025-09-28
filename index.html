@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playing Card Manager</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 15px;
+      font-size: 14px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #cards {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .card {
+      background: #ecf0f1;
+      padding: 10px;
+      margin: 5px;
+      border-radius: 8px;
+      width: 180px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    input {
+      padding: 8px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    #message {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <h1>🃏 Playing Card Manager</h1>
+
+  <div>
+    <button id="showAllBtn">Show All Cards</button>
+  </div>
+
+  <div>
+    <input type="number" id="cardId" placeholder="Enter Card ID">
+    <button id="getCardBtn">Get Card</button>
+    <button id="deleteCardBtn">Delete Card</button>
+  </div>
+
+  <div>
+    <input type="text" id="suit" placeholder="Suit (e.g. Hearts)">
+    <input type="text" id="value" placeholder="Value (e.g. Queen)">
+    <button id="addCardBtn">Add Card</button>
+  </div>
+
+  <div id="message"></div>
+  <div id="cards"></div>
+
+  <!-- Link to your external JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
